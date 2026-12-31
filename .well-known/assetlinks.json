@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.krzysztofautomatyk.taallokeren",
+      "sha256_cert_fingerprints": [
+        "1B:23:A4:48:4B:37:52:1F:F3:AB:BE:5A:C9:8B:BF:5C:30:22:10:74:AB:4A:C3:C7:AF:4A:0D:F7:C4:4E:A8:57"
+      ]
+    }
+  }
+]
